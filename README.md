@@ -1,4 +1,4 @@
-# @appneural/plugin-iptools
+# @appneural/cli-plugin-iptools
 
 plugin-iptools plugin for APPNEURAL CLI
 
